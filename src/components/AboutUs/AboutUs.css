@@ -1,0 +1,474 @@
+/* ========================================
+   ABOUT US PAGE - STYLES
+   Modern, professional design with responsive layout
+   ======================================== */
+
+/* ========================================
+   BASE STYLES & CONTAINER
+   ======================================== */
+.custom-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ========================================
+   HEADER & BANNER SECTION
+   ======================================== */
+.aboutus-header {
+  background-color: #151625;
+  position: relative;
+}
+
+.aboutus-banner {
+  min-height: 50vh;
+  background-color: #151625;
+  background-image: linear-gradient(135deg, rgba(21, 22, 37, 0.95) 0%, rgba(21, 22, 37, 0.85) 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0 50px;
+}
+
+.aboutus-content {
+  width: 100%;
+}
+
+.aboutus-content-head {
+  border: 1px solid #6FCFFE;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* ========================================
+   BREADCRUMB NAVIGATION
+   ======================================== */
+.aboutus-content-head ul.breadcrumb {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.aboutus-content-head ul.breadcrumb li {
+  display: inline-block;
+  color: #6FCFFE;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.aboutus-content-head ul.breadcrumb li + li:before {
+  padding: 0 8px;
+  color: #fff;
+  content: "|\00a0";
+}
+
+.aboutus-content-head ul.breadcrumb li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.aboutus-content-head ul.breadcrumb li a:hover {
+  color: #6FCFFE;
+}
+
+/* ========================================
+   BANNER CONTENT
+   ======================================== */
+.aboutus-content-head h2 {
+  text-align: left;
+  font-size: 36px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.aboutus-content-head p {
+  text-align: left;
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* ========================================
+   ABOUT US CONTENT SECTION
+   ======================================== */
+.aboutus-main-content {
+  background-color: #151625;
+  padding: 80px 0;
+  position: relative;
+}
+
+.section-title {
+  font-size: 42px;
+  color: #6FCFFE;
+  margin: 0 0 30px 0;
+  font-weight: bold;
+  text-align: center;
+}
+
+.tagline-box {
+  background-color: rgba(217, 217, 217, 0.15);
+  border: 1px solid #6FCFFE;
+  padding: 20px 30px;
+  border-left: 5px solid #6FCFFE;
+  margin-bottom: 30px;
+  border-radius: 5px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.company-tagline {
+  font-size: 24px;
+  color: #fff;
+  margin: 0;
+  font-style: italic;
+  font-weight: 500;
+  text-align: center;
+}
+
+.description-section {
+  margin-bottom: 50px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.description-text {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #fff;
+  margin: 0 0 20px 0;
+  text-align: justify;
+}
+
+/* ========================================
+   SERVICES GRID
+   ======================================== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background-color: rgba(217, 217, 217, 0.15);
+  border: 1px solid #6FCFFE;
+  padding: 30px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border-left: 5px solid transparent;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(111, 207, 254, 0.4);
+  border-left-color: #6FCFFE;
+  background-color: rgba(111, 207, 254, 0.1);
+}
+
+.service-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.service-title {
+  font-size: 20px;
+  color: #fff;
+  margin: 0 0 12px 0;
+  font-weight: bold;
+}
+
+.service-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #fff;
+  margin: 0;
+}
+
+/* ========================================
+   VISION & MISSION SECTION
+   ======================================== */
+.vision-mission-section {
+  background-color: #1a1b2e;
+  padding: 80px 0;
+  position: relative;
+}
+
+.vm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.vm-card {
+  background-color: rgba(217, 217, 217, 0.15);
+  border: 1px solid #6FCFFE;
+  padding: 40px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.vm-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #6FCFFE, #4A9FD8);
+}
+
+.vm-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(111, 207, 254, 0.4);
+}
+
+.vm-title {
+  font-size: 32px;
+  color: #6FCFFE;
+  margin: 0 0 20px 0;
+  font-weight: bold;
+}
+
+.vm-text {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #fff;
+  margin: 0;
+  text-align: justify;
+}
+
+/* ========================================
+   CORE VALUES SECTION
+   ======================================== */
+.core-values-section {
+  background-color: #151625;
+  padding: 80px 0;
+  position: relative;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.value-card {
+  background-color: rgba(217, 217, 217, 0.15);
+  border: 1px solid #6FCFFE;
+  padding: 35px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  text-align: center;
+  border-top: 4px solid transparent;
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(111, 207, 254, 0.4);
+  border-top-color: #6FCFFE;
+  background-color: rgba(111, 207, 254, 0.1);
+}
+
+.value-icon {
+  font-size: 56px;
+  margin-bottom: 15px;
+}
+
+.value-title {
+  font-size: 22px;
+  color: #fff;
+  margin: 0 0 15px 0;
+  font-weight: bold;
+}
+
+.value-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #fff;
+  margin: 0;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+.aboutus-footer {
+  background: linear-gradient(135deg, #1a1b2e 0%, #2a2b3e 100%);
+  padding: 60px 20px 40px;
+  text-align: center;
+  position: relative;
+  border-top: 1px solid #6FCFFE;
+}
+
+.footer-wave {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: #151625;
+  clip-path: polygon(0 50%, 100% 0, 100% 0, 0 0);
+}
+
+.footer-content {
+  position: relative;
+  z-index: 1;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logo-icon-small {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #6FCFFE 0%, #4A9FD8 100%);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(111, 207, 254, 0.3);
+}
+
+.logo-text-small {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.logo-main-small {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.logo-tagline-small {
+  font-size: 10px;
+  color: #6FCFFE;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.footer-website {
+  font-size: 22px;
+  color: #6FCFFE;
+  margin: 20px 0 0 0;
+  font-weight: 600;
+}
+
+/* ========================================
+   RESPONSIVE - TABLET (768px - 991px)
+   ======================================== */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+  .vm-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE (< 768px)
+   ======================================== */
+@media (max-width: 768px) {
+  .aboutus-content-head h2 {
+    font-size: 26px;
+  }
+
+  .section-title {
+    font-size: 36px;
+  }
+
+  .company-tagline {
+    font-size: 20px;
+  }
+
+  .description-text {
+    font-size: 16px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vm-title {
+    font-size: 28px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE PORTRAIT (< 576px)
+   ======================================== */
+@media (max-width: 480px) {
+  .aboutus-content-head {
+    padding: 25px;
+  }
+
+  .aboutus-content-head h2 {
+    font-size: 22px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .company-tagline {
+    font-size: 18px;
+  }
+
+  .service-card,
+  .value-card,
+  .vm-card {
+    padding: 25px;
+  }
+
+  .vm-title {
+    font-size: 24px;
+  }
+
+  .value-title {
+    font-size: 20px;
+  }
+}

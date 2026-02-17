@@ -1,0 +1,123 @@
+.custom_container_inner{max-width: 70%;margin: auto;}
+/* Banner Css */
+.Team_header {background-color: #151625;position: relative;cursor: pointer;}
+.migration_banner{height: 100vh;background-color: #151625;background-image: url("../../assets/images/migration.jpeg");background-repeat: no-repeat;background-size:100% 100%;display: flex;align-items: center;justify-content: center;}
+.Team_content_head{border: 1px solid #6FCFFE;background-color: #00000061;border-radius: 10px;padding: 25px 25px 100px 25px;display: flex;align-items: start;justify-content: center;flex-direction: column;margin-top: 150px;}
+.Team_content_head ul.breadcrumb {
+  list-style: none;
+}
+.Team_content_head ul.breadcrumb li {
+  display: inline;color: #6FCFFE;
+  font-size: 14px;
+}
+.Team_content_head ul.breadcrumb li+li:before {
+  padding: 8px;
+  color: #fff;
+  content: "|\00a0";
+}
+.Team_content_head ul.breadcrumb li a {
+  color: #fff;
+  text-decoration: none;
+}
+.Team_content_head ul.breadcrumb li a:hover {
+  color: #6FCFFE;
+  text-decoration: none;
+}
+.Team_content_head h2{text-align: start;font-size: 36px;font-weight: 600;color: #fff;}
+.Team_content_head p{text-align: start;font-size: 16px;font-weight: 400;color: #fff;margin-bottom: 27px;}
+/* Banner end */
+.Support_maintanance,.Industries{padding: 50px 0;}
+.Support_maintanance h2{font-size: 30px;color: #6FCFFE;text-align: center;padding-bottom: 0;margin-bottom: 40px;text-transform: uppercase;}
+.Support_maintanance .strategy{padding: 50px 20px;background-color: #d9d9d925;border: 1px solid #6FCFFE;border-radius: 10px;height: 100%;}
+.Support_maintanance .strategy h2{font-size: 18px;color: #fff;line-height: 1.7;margin-bottom: 10px;}
+.Support_maintanance .strategy p{font-size: 14px;color: #fff;line-height: 1.7;margin-bottom: 0;text-align: center;}
+.Support_maintanance .col-lg-3{margin-bottom: 20px;}
+.button_container{text-align: center;margin-top: 20px;}
+.Industries h2{color: #6FCFFE;font-size: 24px;font-weight: 600;text-transform: uppercase;text-align: center;}
+.Industries p{color: #fff;font-size: 16px;font-weight: 400;text-align: center;}
+.industries_list h2{background-color: #ffffff1f;padding: 25px 30px;border-radius: 50px;margin: 15px 0;font-size: 16px;color:#fff;text-transform: capitalize;font-weight: 400;}
+.industries_list h2:hover{background-color: #6FCFFE;transition: 0.1s ease;color: #000;}
+.contact_side h2{color: #fff;font-size: 40px;font-weight: 600;}
+.contact_side p{color: #fff;font-size: 18px;font-weight: 400;}
+.contact_side h3{color: #6FCFFE;font-size: 24px;font-weight: 600;text-transform: capitalize;}
+.contact_side .address{margin-top: 20px;}
+.contact_side .address h2{color: #fff;font-size: 18px;font-weight: 400;margin-bottom: 20px;}
+.contact_side .address h2 img{width: 50px;height: 50px;}
+
+
+@media screen and (max-width:1920px) and (min-width:1800px) {
+   
+  }
+  @media screen and (max-width:1500px) {
+	
+}
+  @media screen and (max-width:1280px) {
+    .Support_maintanance .topprofile{min-height: 400px;max-height: 400px;}
+}
+@media screen and (max-width:1279px) and (min-width:992px) {
+  .Team_content h2 span,.Team_content h2{font-size: 30px;}
+  .contact_us_head{padding-top: 20px;}
+  .Team_content h2,.Support_maintanance h2{font-size: 24px;}
+  .about_img{margin-bottom: 10px;}
+  .Support_maintanance .topprofile{min-height: 460px;max-height: 460px;}
+  .mission{margin-bottom: 30px;}
+  .guided_trading{padding: 40px 0;}
+  .about_img h3{text-align: left;}
+  .contactus_image{text-align: left;}
+  .contct-us{justify-content: start;padding: 0;}
+  .Contact_Us_sec{padding: 30px 0;}
+  .Our_licences,.Our_licences_content{padding: 30px 0;}
+  .Team_content p{font-size: 16px;}
+}
+@media (max-width:991px){
+  .Team_content h2 span,.Team_content h2{font-size: 30px;}
+  .contact_us_head{padding-top: 20px;}
+  .Team_content h2,.Support_maintanance h2{font-size: 24px;}
+  .about_img{margin-bottom: 10px;}
+  .Support_maintanance .topprofile{min-height: 460px;max-height: 460px;}
+  .mission{margin-bottom: 30px;}
+  .guided_trading{padding: 40px 0;}
+  .about_img h3{text-align: left;}
+  .contactus_image{text-align: left;}
+  .contct-us{justify-content: start;padding: 0;}
+  .Contact_Us_sec{padding: 30px 0;}
+  .Our_licences,.Our_licences_content{padding: 30px 0;}
+  .Team_content p{font-size: 16px;}
+}
+@media(max-width:767px){
+  .Team_content h2 span{font-size: 26px;}
+  .contact_us_head{padding-top: 20px;}
+  .Team_content h2,.Support_maintanance h2{font-size: 24px;}
+  .about_img{margin-bottom: 10px;}
+  .Support_maintanance .topprofile{min-height: 460px;max-height: 460px;}
+  .mission{margin-bottom: 30px;}
+  .guided_trading{padding: 40px 0;}
+  .about_img h3{text-align: left;}
+  .contactus_image{text-align: left;}
+  .contct-us{justify-content: start;padding: 0;}
+  .Contact_Us_sec{padding: 30px 0;}
+  .Our_licences,.Our_licences_content{padding: 30px 0;}
+  .Team_content p{font-size: 16px;}
+}
+@media(max-width:575px)
+{
+  .migration{min-height: 70vh;max-height: 70vh;background-size: cover;}
+    .Team_content h2 span, .Team_content h2,.guided_trading_head h3,.contact_us_head h3,.contact_us_head h3 span,.Our_licences h4,.Our_licences_content h3{font-size: 24px;}
+    .Team_content p,.mission .mission_head p,.contact_us_head p{font-size: 16px;}
+    .Team_header .migration .open_an_account{margin-top: 0 !important;}
+    .Support_maintanance h2,.mission .mission_head h3{font-size: 24px;}
+    .Support_maintanance{padding: 0;}
+    .about_img{flex-direction: column;margin-bottom: 0;}
+    .Support_maintanance .topprofile{align-items: center;min-height: 630px;max-height: 630px;}
+    .Support_maintanance {padding-bottom: 30px;}
+    .guided_trading_head h3{padding-bottom: 20px;}
+    .contct-us{justify-content: center;padding: 0;}
+    .Our_licences{padding: 20px 0;}
+    .contact_us_head h4{font-size: 18px;}
+    .mission{min-height: 580px;margin-bottom: 30px;max-height: 580px;}
+    .Our_licences_content{padding: 20px 0;}
+    .Our_licences_content p{font-size: 14px;}
+    .Our_licences{text-align: center;}
+    .contact_us_head{padding-top: 20px;text-align: center;}
+    .guided_trading{padding: 40px 0;}
+}
